@@ -1,5 +1,3 @@
-document.getElementById("year").textContent = new Date().getFullYear();
-
 const favButtons = document.querySelectorAll('.card-actions button[aria-label="Favorite"] svg')
 
 favButtons.forEach((star) =>{
@@ -22,5 +20,4 @@ searchInput.addEventListener("input", (e) =>{
 });
 
 const yearEl = document.getElementById("year");
-
-if (yearEl) yearEl.textContent = newDate().getFullYear();
+if (yearEl) yearEl.textContent = new Date().getFullYear();
