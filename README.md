@@ -2,7 +2,7 @@
 
 A responsive Gamindustri-themed Admin Dashboard built as part of **The Odin Project** Intermediate HTML and CSS curriculum.
 
-🔗 **[Live Demo](https://github.io)**
+🔗 **[Live Demo](https://nickquinn2036.github.io/TOP-Dashboard/)**
 
 ## Features
 * **CSS Grid Layout:** Nested CSS Grid architecture organizing the sidebar, header, project cards, announcements, and trending feed.
